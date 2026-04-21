@@ -1,0 +1,16 @@
+{
+    "name": "texveo-backend",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node index.js",
+        "dev": "nodemon index.js"
+    },
+    "dependencies": {
+        "express": "^4.21.0",
+        "cors": "^2.8.5",
+        "axios": "^1.7.7",
+        "dotenv": "^16.4.5"
+    }
+}

@@ -1,0 +1,93 @@
+.input-section-card {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.language-toggle {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.toggle-btn {
+    flex: 1;
+    padding: 1rem 0.8rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-weight: 500;
+    user-select: none;
+    touch-action: manipulation;
+    z-index: 300;
+}
+
+.toggle-btn.active {
+    background: linear-gradient(135deg, #646cff 0%, #7c3aed 100%);
+    border-color: transparent;
+    box-shadow: 0 4px 15px rgba(100, 108, 255, 0.4);
+    transform: scale(1.02);
+}
+
+.toggle-btn:active {
+    transform: scale(0.95);
+}
+
+.toggle-btn:hover:not(.active) {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+.input-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.input-header h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.icon-sparkle {
+    color: #ffd700;
+    filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.6));
+}
+
+.input-description {
+    margin-bottom: 2rem;
+    opacity: 0.7;
+    line-height: 1.6;
+}
+
+.input-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.action-row {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1rem;
+}
+
+.generate-btn {
+    width: 100%;
+}
+
+@media (min-width: 640px) {
+    .generate-btn {
+        width: auto;
+        min-width: 200px;
+    }
+}
